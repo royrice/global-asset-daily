@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球资产日报 · 2026年12月4日</title>
+<style>
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #f0f2f5;
+  color: #1a1a2e;
+  line-height: 1.7;
+  padding: 24px 16px;
+  overflow-wrap: break-word;
+}
+.container { max-width: 880px; margin: 0 auto; }
+.header {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+  color: #fff;
+  padding: 32px 36px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+}
+.header::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.header .label {
+  font-size: 12px;
+  color: #64748b;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.header h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; position: relative; z-index: 1; }
+.header .date { font-size: 14px; color: #94a3b8; position: relative; z-index: 1; }
+.summary {
+  word-break: break-all;
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border-left: 4px solid #3b82f6;
+}
+.summary .tag {
+  display: block;
+  font-size: 17px;
+  color: #1e293b;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.summary ul { list-style: none; padding: 0; margin: 4px 0 0 0; }
+.summary li {
+  font-size: 13.5px;
+  color: #475569;
+  padding: 7px 0;
+  border-bottom: 1px dashed #e2e8f0;
+  line-height: 1.6;
+}
+.summary li:last-child { border-bottom: none; }
+.summary li strong { color: #1e293b; margin-right: 6px; font-weight: 700; }
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px 26px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.card-header h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+}
+.card-header .date-tag {
+  font-size: 11px;
+  color: #64748b;
+  background: #f1f5f9;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+.card-comment {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border-left: 3px solid #cbd5e1;
+  line-height: 1.6;
+}
+table { width: 100%; border-collapse: collapse; font-size: 14px; table-layout: fixed; }
+th {
+  text-align: left;
+  padding: 9px 12px;
+  background: #f8fafc;
+  color: #64748b;
+  font-weight: 500;
+  font-size: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+}
+th:nth-child(1), td:nth-child(1) { width: 30%; text-align: left; line-height: 1.4; }
+th:nth-child(2), td:nth-child(2) { width: 26%; text-align: left; }
+th:nth-child(3) { width: 24%; text-align: left; }
+td:nth-child(3) { width: 24%; text-align: left; white-space: nowrap; }
+th:nth-child(4) { width: 20%; text-align: center; }
+td:nth-child(4) { width: 20%; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #fafbfc; }
+.up { color: #dc2626; font-weight: 600; }
+.down { color: #16a34a; font-weight: 600; }
+.flat { color: #94a3b8; }
+.code { color: #94a3b8; font-size: 12px; font-family: "SF Mono", Consolas, monospace; }
+.us-table tr { height: 50px; }
+.us-table td { height: 50px; vertical-align: middle; }
+.note {
+  word-break: break-all;
+  background: #fffbeb;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #92400e;
+  border-left: 3px solid #f59e0b;
+  line-height: 1.7;
+}
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="label">GLOBAL ASSET DAILY</div>
+      <h1>🌍 全球资产日报</h1>
+      <div class="date">2026年12月4日 · 周五 · 共39个标的</div>
+    </div>
+
+  <div class="summary">
+    <span class="tag">今日概览</span>
+    <ul>
+      <li><strong>A股</strong>高开低走全线重挫，沪指跌1.24%报3618.69、创业板指跌4.48%、创业板50跌4.92%，成交2.04万亿放量3950亿，仅白酒银行上涨、近5100股下跌</li>
+      <li><strong>亚太</strong>日经225跌2.70%报59944.73、韩国KOSPI跌5.02%报5241.55，科技权重股杀跌；恒指跌1.17%报22272.52、恒生科技跌1.38%</li>
+      <li><strong>美股</strong>12月3日分化，道指跌0.20%报51156.87终结七连涨，纳指100涨0.89%报27610.99，费半ETF涨4.35%、存储ETF涨6.22%，网络安全股大涨</li>
+      <li><strong>债券/商品</strong>美债窄幅整理，TLT涨0.09%；布油跌2.51%报92.94，COMEX金涨2.16%报3758.80、银涨3.11%，沪铜跌3.33%报91540</li>
+      <li><strong>外汇</strong>美元指数涨0.19%报105.040、盘中创21个月新高；在岸人民币收6.6710跌117点，中间价6.7050调升2基点</li>
+      <li><strong>核心驱动</strong>AI与量子计算冲击加密安全致比特币崩盘跌10%，避险资金转投黄金与网络安全股，全球科技股承压</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>一、A股</h2>
+      <span class="date-tag">12月4日</span>
+    </div>
+    <div class="card-comment">高开低走、全线重挫：沪指跌1.24%报3618.69（跌45.33点），深成指跌3.03%报10701.06、创业板指跌4.48%报2354.09、科创50跌1.60%报1361.08、创业板50跌4.92%。沪深两市成交2.04万亿、放量3950亿，仅460余股上涨、近5100股下跌，超200股跌超9%。仅白酒（+2.23%）、银行（+0.40%）逆势上涨，电子化学品、元件、非金属材料、电池、半导体领跌；恒指跌1.17%报22272.52，恒生科技跌1.38%</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>上证指数</td><td class="code">000001</td><td>3618.69</td><td class="down">-1.24%</td></tr>
+      <tr><td>中证全指</td><td class="code">000985</td><td>4945.42</td><td class="down">-2.53%</td></tr>
+      <tr><td>科创50</td><td class="code">000688</td><td>1361.08</td><td class="down">-1.60%</td></tr>
+      <tr><td>创业板50</td><td class="code">399673</td><td>2331.88</td><td class="down">-4.92%</td></tr>
+      <tr><td>恒生指数</td><td class="code">HSI</td><td>22272.52</td><td class="down">-1.17%</td></tr>
+      <tr><td>富时A50</td><td class="code">CNWO</td><td>12929.81</td><td class="down">-1.14%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>二、美股</h2>
+      <span class="date-tag">12月3日</span>
+    </div>
+    <div class="card-comment">走势分化、芯片与网络安全股大涨：道指跌0.20%报51156.87（跌100.45点），终结七连涨；标普500涨0.06%报7405.98、纳指综指涨0.34%报24773.02、纳指100涨0.89%报27610.99。美国国安局警告前沿AI或冲击现有加密体系、八家科技巨头联署支持后量子密码迁移，Palo Alto涨14.2%、IonQ涨20.3%，费半ETF涨4.35%、存储ETF涨6.22%；中概互联网ETF跌1.75%、中国半导体ETF跌1.68%</div>
+    <table class="us-table">
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>纳斯达克</td><td class="code">NDX</td><td>27610.99</td><td class="up">+0.89%</td></tr>
+      <tr><td>道琼斯</td><td class="code">DJIA</td><td>51156.87</td><td class="down">-0.20%</td></tr>
+      <tr><td>费城半导体ETF</td><td class="code">SOXX</td><td>147.30</td><td class="up">+4.35%</td></tr>
+      <tr><td>存储ETF</td><td class="code">DRAM</td><td>44.57</td><td class="up">+6.22%</td></tr>
+      <tr><td>中概互联网ETF</td><td class="code">KWEB</td><td>21.37</td><td class="down">-1.75%</td></tr>
+      <tr><td>中国半导体ETF</td><td class="code">SMHC</td><td>36.22</td><td class="down">-1.68%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>三、亚太</h2>
+      <span class="date-tag">12月4日</span>
+    </div>
+    <div class="card-comment">日韩股市集体重挫：日经225跌2.70%报59944.73（跌1665.17点），盘中最高62157.84、最低59748.54，半导体与AI权重股杀跌；韩国KOSPI跌5.02%报5241.55（跌276.72点），盘中最高5682.55后单边跳水，三星电子、SK海力士领跌。全球科技股估值担忧与比特币崩盘叠加，亚太风险偏好急剧降温</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>日经225</td><td class="code">N225</td><td>59944.73</td><td class="down">-2.70%</td></tr>
+      <tr><td>韩国KOSPI</td><td class="code">KS11</td><td>5241.55</td><td class="down">-5.01%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>四、欧洲</h2>
+      <span class="date-tag">12月3日</span>
+    </div>
+    <div class="card-comment">三大股指微涨、动能明显减弱：DAX涨0.24%报25864.01（涨62.77点）、CAC40涨0.08%报8365.59（涨6.50点）、富时100涨0.02%报10926.52（涨2.42点），在前一日创历史收盘新高后高位整理。贵金属生产商弗雷斯尼洛涨4.41%、罗尔斯罗伊斯涨3.62%支撑英股，IG集团跌4.10%、伦敦证交所集团跌3.10%</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>德国<br>DAX</td><td class="code">GDAXI</td><td>25864.01</td><td class="up">+0.24%</td></tr>
+      <tr><td>法国CAC40</td><td class="code">FCHI</td><td>8365.59</td><td class="up">+0.08%</td></tr>
+      <tr><td>英国<br>富时100</td><td class="code">FTSE</td><td>10926.52</td><td class="up">+0.02%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>五、新兴市场</h2>
+      <span class="date-tag">12月2日</span>
+    </div>
+    <div class="card-comment">三只QDII净值仍停留在12月2日、走势分化：沙特ETF涨0.66%报0.8377，油价虽回落但海湾市场仍获资金支撑；巴西ETF跌1.47%报0.9796，连续第二日下跌、失守1元关口；印度LOF跌0.45%报1.3646，随亚太科技股走弱</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>沙特ETF</td><td class="code">520830</td><td>0.8377</td><td class="up">+0.66%</td></tr>
+      <tr><td>巴西ETF</td><td class="code">520870</td><td>0.9796</td><td class="down">-1.47%</td></tr>
+      <tr><td>印度LOF</td><td class="code">164824</td><td>1.3646</td><td class="down">-0.45%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>六、外汇</h2>
+      <span class="date-tag">12月3日-12月4日</span>
+    </div>
+    <div class="card-comment">美元指数12月3日纽约尾市涨0.19%报105.040，盘中一度升至105.260、创21个月新高，ADP就业超预期强化市场对美联储继续加息的押注。欧元跌0.20%报1.0816、英镑报1.2972，日元报160.77微升0.04%、仍站在160关口上方。12月4日在岸人民币16:30收报6.6710、较上一交易日跌117点，中间价6.7050、调升2个基点</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>美元指数</td><td class="code">DXY</td><td>105.040</td><td class="up">+0.19%</td></tr>
+      <tr><td>欧元/美元</td><td class="code">EURUSD</td><td>1.0816</td><td class="down">-0.20%</td></tr>
+      <tr><td>美元/RMB</td><td class="code">USDCNY</td><td>6.6710</td><td class="up">+0.18%</td></tr>
+      <tr><td>美元/日元</td><td class="code">USDJPY</td><td>160.77</td><td class="down">-0.04%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>七、债券</h2>
+      <span class="date-tag">12月3日</span>
+    </div>
+    <div class="card-comment">美债窄幅整理、长端企稳：IEF跌0.02%报90.39、TLT涨0.09%报79.87、UTHY涨0.12%报37.75，10年期收益率在5%附近高位徘徊。国内债市高位微调，十年国债ETF跌0.05%报136.344、30年国债ETF跌0.05%报121.9997，结束此前连创新高的走势</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>美国7-10年国债ETF</td><td class="code">IEF</td><td>90.39</td><td class="down">-0.02%</td></tr>
+      <tr><td>美国20年+国债ETF</td><td class="code">TLT</td><td>79.87</td><td class="up">+0.09%</td></tr>
+      <tr><td>美国30年国债ETF</td><td class="code">UTHY</td><td>37.75</td><td class="up">+0.12%</td></tr>
+      <tr><td>十年国债ETF</td><td class="code">511260</td><td>136.344</td><td class="down">-0.05%</td></tr>
+      <tr><td>30年国债ETF</td><td class="code">511090</td><td>121.9997</td><td class="down">-0.05%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>八、REITs</h2>
+      <span class="date-tag">12月3日-12月4日</span>
+    </div>
+    <div class="card-comment">美国REIT ETF涨0.49%报111.67，长端收益率企稳与道指韧性支撑地产板块。中证REITs全收益微涨0.02%报929.68，日内最高929.83、最低927.18，27涨20平2跌，在A股大跌中体现抗跌属性</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>美国REIT ETF</td><td class="code">RWR</td><td>111.67</td><td class="up">+0.49%</td></tr>
+      <tr><td>中证REITs全收益</td><td class="code">932047</td><td>929.68</td><td class="up">+0.02%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>九、商品</h2>
+      <span class="date-tag">12月3日-12月4日</span>
+    </div>
+    <div class="card-comment">油跌金涨、避险切换明显：布伦特2月合约跌2.51%收92.94美元，WTI 1月合约跌3.02%收84.36美元，美国原油库存增加与年底获利了结压制油价。COMEX 2月金涨2.16%报3758.80、3月银涨3.11%报46.12，加密崩盘推动资金涌入贵金属。国内商品普跌，沪铜跌3.33%报91540元、豆粕跌1.36%报3189、玉米跌0.64%报2162</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>布伦特油</td><td class="code">BRN0W</td><td>92.94</td><td class="down">-2.51%</td></tr>
+      <tr><td>COMEX金</td><td class="code">GCY0</td><td>3758.80</td><td class="up">+2.16%</td></tr>
+      <tr><td>COMEX银</td><td class="code">SIY0</td><td>46.12</td><td class="up">+3.12%</td></tr>
+      <tr><td>沪铜连续</td><td class="code">cu0001</td><td>91540</td><td class="down">-3.33%</td></tr>
+      <tr><td>豆粕连续</td><td class="code">m0001</td><td>3189</td><td class="down">-1.36%</td></tr>
+      <tr><td>玉米连续</td><td class="code">c0001</td><td>2162</td><td class="down">-0.64%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>十、加密货币</h2>
+      <span class="date-tag">12月3日</span>
+    </div>
+    <div class="card-comment">加密市场崩盘：比特币跌10.32%报52853.16美元，为2022年11月FTX事件以来最大单日跌幅，盘中一度重挫约14%至50855、创两年多新低；以太坊跌1.99%报1614.46，盘中最低1480后收复大半跌幅。Anthropic披露量子算法研究成果、美国国安局等机构警告现有密码体系受威胁、13个沉睡近17年的地址被激活，全市场超32万人爆仓、爆仓额逾18亿美元</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>比特币</td><td class="code">BTC</td><td>52853.16</td><td class="down">-10.32%</td></tr>
+      <tr><td>以太坊</td><td class="code">ETH</td><td>1614.46</td><td class="down">-1.99%</td></tr>
+      </table>
+  </div>
+
+  <div class="note">
+    数据说明：A股、恒生、中证全指、日经225、韩国KOSPI、中证REITs及国内商品为12月4日收盘；美股、美债ETF、美国REIT、欧洲三大股指、布伦特油、COMEX金银、美元指数及欧元/美元、美元/日元为12月3日收盘（纽约尾市）；比特币与以太坊为UTC日K线（北京时间08:00切日）12月3日收盘价、取当日已走完的完整K线；COMEX黄金为2027年2月合约、白银为2027年3月合约，涨跌幅按前收盘价计算；布伦特油为2027年2月合约；国内债券ETF为12月3日单位净值，QDII三只为12月2日单位净值；在岸人民币为12月4日16:30官方收盘，中间价为12月4日9:15发布；富时A50为指数现货收盘。
+  </div>
+
+    <div class="footer">全球资产日报 · 2026年12月4日 · 39个标的 · 由AI生成</div>
+  </div>
+</body>
+</html>
