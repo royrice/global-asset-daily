@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球资产日报 · 2026年12月14日</title>
+<style>
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #f0f2f5;
+  color: #1a1a2e;
+  line-height: 1.7;
+  padding: 24px 16px;
+  overflow-wrap: break-word;
+}
+.container { max-width: 880px; margin: 0 auto; }
+.header {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+  color: #fff;
+  padding: 32px 36px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+}
+.header::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.header .label {
+  font-size: 12px;
+  color: #64748b;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.header h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; position: relative; z-index: 1; }
+.header .date { font-size: 14px; color: #94a3b8; position: relative; z-index: 1; }
+.summary {
+  word-break: break-all;
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border-left: 4px solid #3b82f6;
+}
+.summary .tag {
+  display: block;
+  font-size: 17px;
+  color: #1e293b;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.summary ul { list-style: none; padding: 0; margin: 4px 0 0 0; }
+.summary li {
+  font-size: 13.5px;
+  color: #475569;
+  padding: 7px 0;
+  border-bottom: 1px dashed #e2e8f0;
+  line-height: 1.6;
+}
+.summary li:last-child { border-bottom: none; }
+.summary li strong { color: #1e293b; margin-right: 6px; font-weight: 700; }
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px 26px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.card-header h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+}
+.card-header .date-tag {
+  font-size: 11px;
+  color: #64748b;
+  background: #f1f5f9;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+.card-comment {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border-left: 3px solid #cbd5e1;
+  line-height: 1.6;
+}
+table { width: 100%; border-collapse: collapse; font-size: 14px; table-layout: fixed; }
+th {
+  text-align: left;
+  padding: 9px 12px;
+  background: #f8fafc;
+  color: #64748b;
+  font-weight: 500;
+  font-size: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+}
+th:nth-child(1), td:nth-child(1) { width: 30%; text-align: left; line-height: 1.4; }
+th:nth-child(2), td:nth-child(2) { width: 26%; text-align: left; }
+th:nth-child(3) { width: 24%; text-align: left; }
+td:nth-child(3) { width: 24%; text-align: left; white-space: nowrap; }
+th:nth-child(4) { width: 20%; text-align: center; }
+td:nth-child(4) { width: 20%; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #fafbfc; }
+.up { color: #dc2626; font-weight: 600; }
+.down { color: #16a34a; font-weight: 600; }
+.flat { color: #94a3b8; }
+.code { color: #94a3b8; font-size: 12px; font-family: "SF Mono", Consolas, monospace; }
+.us-table tr { height: 50px; }
+.us-table td { height: 50px; vertical-align: middle; }
+.note {
+  word-break: break-all;
+  background: #fffbeb;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #92400e;
+  border-left: 3px solid #f59e0b;
+  line-height: 1.7;
+}
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="label">GLOBAL ASSET DAILY</div>
+      <h1>🌍 全球资产日报</h1>
+      <div class="date">2026年12月14日 · 周一 · 共39个标的</div>
+    </div>
+
+  <div class="summary">
+    <span class="tag">今日概览</span>
+    <ul>
+      <li><strong>A股</strong>电力、电网设备与汽车整车领涨，长城汽车获海外补贴涨停；半导体、光刻机、量子科技调整</li>
+      <li><strong>亚太</strong>日韩股市双双大涨，日经领跑亚太，韩国总统喊话现在是最便宜的买点</li>
+      <li><strong>美股</strong>油价暴跌缓解通胀担忧，半导体与存储链强势反弹，道指受能源股拖累小跌</li>
+      <li><strong>债券/商品</strong>油价单日重挫6%，中东局势缓和与需求疲软共振；金银窄幅整理，国内债市走强</li>
+      <li><strong>外汇</strong>美元指数小幅回落，人民币中间价上调但即期收贬，日元避险需求降温</li>
+      <li><strong>核心驱动</strong>国际油价暴跌6%缓解通胀担忧，科技股与半导体率先反弹，但欧洲股市与道指仍承压，美元同步回落</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>一、A股</h2>
+      <span class="date-tag">12月14日</span>
+    </div>
+    <div class="card-comment">电力、电网设备、汽车整车领涨，长城汽车获41.74亿海外补贴涨停；半导体、光刻机、量子科技走弱</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>上证指数</td><td class="code">000001</td><td>3632.59</td><td class="up">+0.10%</td></tr>
+      <tr><td>中证全指</td><td class="code">000985</td><td>4996.23</td><td class="up">+0.44%</td></tr>
+      <tr><td>科创50</td><td class="code">000688</td><td>1333.12</td><td class="down">-1.10%</td></tr>
+      <tr><td>创业板50</td><td class="code">399673</td><td>2283.54</td><td class="up">+0.41%</td></tr>
+      <tr><td>恒生指数</td><td class="code">HSI</td><td>22332.37</td><td class="up">+0.47%</td></tr>
+      <tr><td>富时A50</td><td class="code">CNWO</td><td>12745.99</td><td class="down">-0.09%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>二、美股</h2>
+      <span class="date-tag">12月11日</span>
+    </div>
+    <div class="card-comment">油价暴跌缓解通胀担忧，费半与存储链强势反弹，能源股拖累道指小幅收跌</div>
+    <table class="us-table">
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>纳斯达克</td><td class="code">NDX</td><td>26312.85</td><td class="up">+1.28%</td></tr>
+      <tr><td>道琼斯</td><td class="code">DJIA</td><td>48993.88</td><td class="down">-0.31%</td></tr>
+      <tr><td>费城半导体ETF</td><td class="code">SOXX</td><td>133.75</td><td class="up">+3.89%</td></tr>
+      <tr><td>存储ETF</td><td class="code">DRAM</td><td>40.35</td><td class="up">+1.84%</td></tr>
+      <tr><td>中概互联网ETF</td><td class="code">KWEB</td><td>22.39</td><td class="up">+3.27%</td></tr>
+      <tr><td>中国半导体ETF</td><td class="code">SMHC</td><td>34.7500</td><td class="up">+0.09%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>三、亚太</h2>
+      <span class="date-tag">12月14日</span>
+    </div>
+    <div class="card-comment">日韩股市集体大涨，日经领跑；韩国总统李在明喊话现在是买韩股最便宜时机，情绪回暖</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>日经225</td><td class="code">N225</td><td>58683.56</td><td class="up">+1.94%</td></tr>
+      <tr><td>韩国KOSPI</td><td class="code">KS11</td><td>5131.24</td><td class="up">+1.32%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>四、欧洲</h2>
+      <span class="date-tag">12月11日</span>
+    </div>
+    <div class="card-comment">油价与矿业股拖累欧股普跌，德国DAX跌幅居前；市场等待欧洲央行与英国央行本周议息</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>德国<br>DAX</td><td class="code">GDAXI</td><td>25315.60</td><td class="down">-1.13%</td></tr>
+      <tr><td>法国CAC40</td><td class="code">FCHI</td><td>8230.29</td><td class="down">-0.37%</td></tr>
+      <tr><td>英国<br>富时100</td><td class="code">FTSE</td><td>10790.92</td><td class="down">-0.79%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>五、新兴市场</h2>
+      <span class="date-tag">12月14日</span>
+    </div>
+    <div class="card-comment">三只QDII场内齐涨，巴西ETF领涨，印度、沙特小幅跟随，溢价率维持低位</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>沙特ETF</td><td class="code">520830</td><td>0.828</td><td class="up">+0.36%</td></tr>
+      <tr><td>巴西ETF</td><td class="code">520870</td><td>0.920</td><td class="up">+0.66%</td></tr>
+      <tr><td>印度LOF</td><td class="code">164824</td><td>1.359</td><td class="up">+0.74%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>六、外汇</h2>
+      <span class="date-tag">12月11日-12月14日</span>
+    </div>
+    <div class="card-comment">美元指数小幅回落，人民币中间价上调但即期收贬，日元随避险需求降温走弱</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>美元指数</td><td class="code">DXY</td><td>105.506</td><td class="down">-0.16%</td></tr>
+      <tr><td>欧元/美元</td><td class="code">EURUSD</td><td>1.0783</td><td class="up">+0.16%</td></tr>
+      <tr><td>美元/RMB</td><td class="code">USDCNY</td><td>6.6877</td><td class="up">+0.14%</td></tr>
+      <tr><td>美元/日元</td><td class="code">USDJPY</td><td>161.40</td><td class="down">-0.15%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>七、债券</h2>
+      <span class="date-tag">12月11日-12月14日</span>
+    </div>
+    <div class="card-comment">美债收益率小幅下行，长端ETF续涨；国内债市暖意延续，30年国债ETF涨幅居前</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>美国7-10年国债ETF</td><td class="code">IEF</td><td>91.73</td><td class="up">+0.23%</td></tr>
+      <tr><td>美国20年+国债ETF</td><td class="code">TLT</td><td>81.78</td><td class="up">+0.28%</td></tr>
+      <tr><td>美国30年国债ETF</td><td class="code">UTHY</td><td>38.6500</td><td class="up">+0.30%</td></tr>
+      <tr><td>十年国债ETF</td><td class="code">511260</td><td>136.950</td><td class="up">+0.12%</td></tr>
+      <tr><td>30年国债ETF</td><td class="code">511090</td><td>124.425</td><td class="up">+0.42%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>八、REITs</h2>
+      <span class="date-tag">12月11日-12月14日</span>
+    </div>
+    <div class="card-comment">美国REIT跟随美股小幅反弹；中证REITs全收益微跌，成交清淡</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>美国REIT ETF</td><td class="code">RWR</td><td>110.34</td><td class="up">+0.42%</td></tr>
+      <tr><td>中证REITs全收益</td><td class="code">932047</td><td>925.75</td><td class="down">-0.09%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>九、商品</h2>
+      <span class="date-tag">12月11日-12月14日</span>
+    </div>
+    <div class="card-comment">中东局势缓和叠加需求疲软，布油单日暴跌6%；金银窄幅整理，沪铜延续跌势</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>布伦特油</td><td class="code">BRN0W</td><td>84.77</td><td class="down">-6.00%</td></tr>
+      <tr><td>COMEX金</td><td class="code">GCY0</td><td>3743.70</td><td class="down">-0.06%</td></tr>
+      <tr><td>COMEX银</td><td class="code">SIY0</td><td>43.682</td><td class="down">-1.45%</td></tr>
+      <tr><td>沪铜连续</td><td class="code">cu0001</td><td>91020</td><td class="down">-1.26%</td></tr>
+      <tr><td>豆粕连续</td><td class="code">m0001</td><td>3125</td><td class="down">-0.79%</td></tr>
+      <tr><td>玉米连续</td><td class="code">c0001</td><td>2165</td><td class="up">+0.56%</td></tr>
+      </table>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>十、加密货币</h2>
+      <span class="date-tag">12月13日</span>
+    </div>
+    <div class="card-comment">比特币、以太坊窄幅震荡，波动率回落至近期低位，资金观望情绪浓厚</div>
+    <table>
+      <tr><th>标的名称</th><th>代码</th><th>现价</th><th>涨跌幅</th></tr>
+      <tr><td>比特币</td><td class="code">BTC</td><td>47601.21</td><td class="down">-0.05%</td></tr>
+      <tr><td>以太坊</td><td class="code">ETH</td><td>1469.86</td><td class="up">+0.79%</td></tr>
+      </table>
+  </div>
+
+  <div class="note">
+    数据说明：A股、恒生、中证全指、日经225、韩国KOSPI、中证REITs及国内商品为12月14日收盘；美股、美债ETF、美国REIT、欧洲三大股指、布伦特油、COMEX金银、美元指数及欧元/美元、美元/日元为12月11日收盘（纽约尾市）；比特币与以太坊为UTC日K线（北京时间08:00切日）12月13日收盘价、取当日已走完的完整K线；COMEX黄金为2027年2月合约、白银为2027年3月合约，涨跌幅按官方同合约涨跌幅；布伦特油为2027年2月合约；国内债券ETF与三只QDII为12月14日场内收盘价（15:00沪深交易所收盘）；在岸人民币为12月14日16:30官方收盘，中间价为12月14日9:15发布；富时A50为指数现货收盘。
+  </div>
+
+    <div class="footer">全球资产日报 · 2026年12月14日 · 39个标的 · 由AI生成</div>
+  </div>
+</body>
+</html>
